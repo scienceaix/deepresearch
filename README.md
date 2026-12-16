@@ -239,6 +239,7 @@ For more detailed report, please refer to
 | ​AI Evaluation & Benchmarking​       | Learn to ExplainMultimodal Reasoning via Thought Chains for Science Question Answering                                                                | https://arxiv.org/pdf/2209.09513                                                                                                                  |
 | ​AI Evaluation & Benchmarking​       | Benchmarking Agentic Workflow Generation                                                                                                              | https://arxiv.org/abs/2410.07869                                                                                                                  |
 | ​AI Evaluation & Benchmarking​       | TheAgentCompanyBenchmarking LLM Agents on Consequential Real World Tasks                                                                              | https://arxiv.org/abs/2412.14161                                                                                                                  |                                                                                                               |
+| ​AI Evaluation & Benchmarking​       | Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports                                                            | https://arxiv.org/abs/2510.02190                                                                                                                  |
 
 ## Citation
 ```python
