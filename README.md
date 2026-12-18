@@ -94,6 +94,7 @@ For more detailed report, please refer to
 | Open-source   | ​Research/Academic Search     | HKUDS/AI-Researcher                                 | https://github.com/HKUDS/AI-Researcher                                                      |
 | Closed-source | ​Research/Academic Search     | Genspark                                            | nan                                                                                         |
 | Open-source   | ​Research/Academic Search     | Deep Research Client                                | https://monarch-initiative.github.io/deep-research-client/                                  |
+| Open-source   | ​Research/Academic Search     | HealthVietnam (Medical QA Skill & Remote MCP)       | https://github.com/healthvietnam/healthvietnam.com                                          |
 | Open-source   | Model Training Frameworks​    | Agent-RL/ReSearch                                   | https://github.com/Agent-RL/ReSearch                                                        |
 | Open-source   | Model Training Frameworks​    | DSPy                                                | https://github.com/stanfordnlp/dspy                                                         |
 | Open-source   | Model Training Frameworks​    | Gair-NLP/DeepResearcher                             | https://github.com/GAIR-NLP/DeepResearcher                                                  |
