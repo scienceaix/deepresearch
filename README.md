@@ -38,6 +38,7 @@ For more detailed report, please refer to
 | Closed-source | ​AI Assistant Tools​           | Microsoft Copilot                                   | https://www.microsoft.com/en-us/microsoft-copilot/organizations                             |
 | Closed-source | ​AI Assistant Tools​           | MiniMax                                             | nan                                                                                         |
 | Closed-source | ​AI Assistant Tools​           | Skywork                                             | nan                                                                                         |
+| Open-source | AI Assistant Tools | Ergo | https://github.com/tudor-22/Ergo |
 | Closed-source | Workflow​                     | Claude Research                                     | https://www.anthropic.com/news/research                                                     |
 | Open-source   | Workflow​                     | Google-gemini/gemini-fullstack-langgraph-quickstart | https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart                      |
 | Open-source   | Workflow​                     | Dzhng/deep-research                                 | https://github.com/dzhng/deep-research                                                      |
