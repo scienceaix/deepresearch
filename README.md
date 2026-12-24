@@ -7,6 +7,7 @@ For more detailed report, please refer to
 
 | Category      | Subcategory                  | Name                                                | URL                                                                                         |
 |:--------------|:-----------------------------|:----------------------------------------------------|:--------------------------------------------------------------------------------------------|
+| Open-source | Multi-Agent Deep Research Harness | LongCat-DeepResearch | https://github.com/meituan-longcat/LongCat-DeepResearch |
 | Open-source   | Agent Framework              | XAgent                                              | https://github.com/OpenBMB/XAgent                                                           |
 | Open-source   | Agent Framework              | AutoGen                                             | https://github.com/microsoft/autogen                                                        |
 | Open-source   | Agent Framework              | Qwen-Agent                                          | https://github.com/QwenLM/Qwen-Agent                                                        |
@@ -107,6 +108,7 @@ For more detailed report, please refer to
 
 | Category                           | Paper Title                                                                                                                                           | URL                                                                                                                                               |
 |:-----------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------|
+| Agent Framework & Multi-Agent System | LongCat-DeepResearch Technical Report | https://arxiv.org/abs/2609.36071 |
 | ​AI Agent Frameworks & Development​  | AutoAgent: A Fully-Automated and Zero-Code Framework for LLM Agents                                                                                   | https://arxiv.org/pdf/2502.05957                                                                                                                  |
 | ​AI Agent Frameworks & Development​  | Building effective agents                                                                                                                             | https://www.anthropic.com/engineering/building-effective-agents                                                                                   |
 | ​AI Agent Frameworks & Development​  | OpenAgents: An Open Platform for Language Agents in the Wild                                                                                          | https://arxiv.org/pdf/2310.10634                                                                                                                  |
