@@ -8,6 +8,7 @@ For more detailed report, please refer to
 | Category      | Subcategory                  | Name                                                | URL                                                                                         |
 |:--------------|:-----------------------------|:----------------------------------------------------|:--------------------------------------------------------------------------------------------|
 | Open-source | Multi-Agent Deep Research Harness | LongCat-DeepResearch | https://github.com/meituan-longcat/LongCat-DeepResearch |
+| Open-source | Research Workspace | Dr. Claw | https://github.com/OpenLAIR/dr-claw |
 | Open-source   | Agent Framework              | XAgent                                              | https://github.com/OpenBMB/XAgent                                                           |
 | Open-source   | Agent Framework              | AutoGen                                             | https://github.com/microsoft/autogen                                                        |
 | Open-source   | Agent Framework              | Qwen-Agent                                          | https://github.com/QwenLM/Qwen-Agent                                                        |
